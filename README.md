@@ -9,7 +9,7 @@ Va dans **[Releases](https://github.com/Baskohdev/Dubowl-Beta/releases)**, puis 
 | Ordinateur | Fichier | Version |
 |---|---|---|
 | **Mac** (puce Apple M1 ou plus récente) | `Dubowl-Beta-mac.zip` | [la dernière](https://github.com/Baskohdev/Dubowl-Beta/releases/latest) |
-| **Windows** | `Dubowl-Beta.exe` | [0.3.0](https://github.com/Baskohdev/Dubowl-Beta/releases/tag/v0.3.0), la suite arrive bientôt |
+| **Windows** 64 bits | `Dubowl-Beta.exe` | [la dernière](https://github.com/Baskohdev/Dubowl-Beta/releases/latest) |
 | **Linux** 64 bits | `Dubowl-Beta-Linux.tar.gz` | [0.3.0](https://github.com/Baskohdev/Dubowl-Beta/releases/tag/v0.3.0), la suite arrive bientôt |
 
 ### Installer
